@@ -1,2 +1,6 @@
-*env/
-_pycache_/*
+todo/
+__pycache__/
+*.pyc
+*.db
+.env
+
